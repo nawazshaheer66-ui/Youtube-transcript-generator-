@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Notes & QR Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📚 YouTube Notes Generator</h1>
+
+        <p>
+            Paste any YouTube video link below to generate AI-powered study notes.
+        </p>
+
+        <input
+            type="url"
+            id="videoUrl"
+            placeholder="https://youtube.com/watch?v=..."
+        >
+
+        <button onclick="generateNotes()">
+            Generate Notes
+        </button>
+
+        <pre id="output"></pre>
+
+    </div>
+
+
+    <div class="container">
+
+        <h1>🔳 QR Code Generator</h1>
+
+        <p>
+            Enter any website URL to instantly generate a QR code.
+        </p>
+
+        <input
+            type="url"
+            id="qrUrl"
+            placeholder="https://example.com"
+        >
+
+        <button onclick="generateQR()">
+            Generate QR Code
+        </button>
+
+        <div id="qrOutput">
+
+            <img
+                id="qrImage"
+                alt="QR Code"
+                style="display:none;"
+            >
+
+            <p id="qrMessage"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
